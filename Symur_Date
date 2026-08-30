@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Symur — Will you go on a date with me?</title>
+<meta name="description" content="A private, romantic, official invitation from Symur." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="index">
+<a href="#main" class="skip-link">Skip to content</a>
+
+<nav class="dp-nav" aria-label="Primary">
+  <div class="dp-nav__inner">
+    <div class="dp-brand">
+      <img src="assets/primate.jpg" alt="Symur" class="dp-brand__photo" />
+      <span><span class="dp-brand__heart">♥</span> Symur</span>
+    </div>
+    <div class="dp-nav__right">
+      <span class="dp-tag" data-i18n="nav.tag">PRIVATE • ROMANTIC • OFFICIAL</span>
+      <div class="lang-select-wrap">
+        <label for="langSelect" class="sr-only" style="position:absolute;left:-9999px;" data-i18n="nav.langLabel">Choose your language</label>
+        <select id="langSelect" class="lang-select" aria-label="Choose your language">
+          <option value="en">English</option>
+          <option value="bn">বাংলা</option>
+          <option value="hi">हिन्दी</option>
+          <option value="ur">اردو</option>
+          <option value="ar">العربية</option>
+          <option value="tr">Türkçe</option>
+        </select>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main id="main" class="fit-viewport">
+<div class="fit-content">
+  <section class="hero container">
+    <div class="hero__grid">
+      <div class="hero__content">
+        <h1 class="hero__headline">
+          <span data-i18n="hero.headlinePre">Will you go on a </span><span class="gradient-text" data-i18n="hero.headlineHi">date</span><span data-i18n="hero.headlinePost"> with me?</span>
+        </h1>
+        <p class="hero__small" data-i18n="hero.small">Zero commitment. Maximum vibes. Probably.</p>
+        <div class="hero__actions">
+          <button type="button" class="btn btn-ghost btn-no" id="noBtn" data-i18n="hero.no">NO</button>
+          <button type="button" class="btn btn-primary" id="yesBtn" data-i18n="hero.yes">YES ♥</button>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="profile-card">
+          <div class="profile-card__glow" aria-hidden="true"></div>
+          <div class="floating-msg floating-msg--1" data-i18n="floating.0">✨ good vibes only</div>
+          <div class="floating-msg floating-msg--2" data-i18n="floating.1">🍓 one date, please?</div>
+          <div class="floating-msg floating-msg--3" data-i18n="floating.2">💌 highly confidential</div>
+          <div class="floating-msg floating-msg--4" data-i18n="floating.3">🐒 gentleman awaiting response</div>
+          <div class="floating-msg floating-msg--5" data-i18n="floating.4">❤️ application pending</div>
+
+          <div class="profile-card__photo-wrap">
+            <div class="profile-card__orbit" aria-hidden="true"></div>
+            <img src="assets/primate.jpg" alt="Symur portrait" class="profile-card__photo" />
+            <div class="profile-card__heart" aria-hidden="true">♥</div>
+          </div>
+          <div class="profile-card__name" data-i18n="profile.name">Symur</div>
+          <div class="profile-card__label" data-i18n="profile.label">♥ MALE Symur</div>
+          <p class="profile-card__tagline" data-i18n="profile.tagline">Currently accepting applications for one extremely important date.</p>
+          <dl class="profile-card__details">
+            <div class="profile-card__row"><dt data-i18n="profile.s1l">Relationship status</dt><dd data-i18n="profile.s1v">Waiting for her answer</dd></div>
+            <div class="profile-card__row"><dt data-i18n="profile.s2l">Availability</dt><dd data-i18n="profile.s2v">Suspiciously available</dd></div>
+            <div class="profile-card__row"><dt data-i18n="profile.s3l">Romance level</dt><dd data-i18n="profile.s3v">Highly classified</dd></div>
+            <div class="profile-card__row"><dt data-i18n="profile.s4l">Gentleman status</dt><dd data-i18n="profile.s4v">Confirmed</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="dp-footer">
+    <div class="container">Symur — private romantic invitation</div>
+  </footer>
+</div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
